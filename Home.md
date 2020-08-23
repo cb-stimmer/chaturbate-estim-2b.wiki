@@ -1,7 +1,4 @@
 Welcome to the chaturbate-estim-2b wiki!
 
-Instalation instructions:
-See README.md
-
-Configuration:
-Link to Config page
+* [Instalation instructions](https://github.com/cb-stimmer/chaturbate-estim-2b#chaturbate-e-stim-2b-controller)
+* [Settings](../Settings)
