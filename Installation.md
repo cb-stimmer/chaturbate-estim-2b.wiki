@@ -19,7 +19,7 @@ pip install pyserial
   * Use default options
   * Make sure "Automatic install necessary tools." is selected.
   * After clicking finish a command-line window will pop up. Press any letter key two times to continue.
-![screenshot](imb/node_install2.png)
+![screenshot](img/node_install2.png)
 * Reboot
 * Start "node js command prompt"
 Run in folder of chaturbate e-stim controller:
