@@ -2,9 +2,11 @@
 
 The settings file is contains two main parts. The first are the common settings. These are the serial port and power / mode settings for the 2b. The other are the tip levels that specify how the 2b reacts to incoming tips.  
 
-The settings file can be changed during the use of the script. The file will be checked every 10 seconds. And if its changed the new settings are reloaded and the 2b is set to the configured mode.
+The settings file can be changed during the use of the script. The file will be checked every 10 seconds. And if its changed the new settings are reloaded and the 2b is set to the configured mode.  
 
-###Known issues:
+After downloading the script files the `settings.json.example` must be renamed to `settings.json` .  
+
+### Known issues:
 The token amount is misspelled in the code. So make sure it is spelled as `ammount` in the settings file. This will be fixed in a future update of the script.
 
 ## Common settings
