@@ -13,3 +13,6 @@ yarn start <USERNAME HERE>
 # or
 npm start <USERNAME HERE>
 ```
+
+[comment]: # (SPDX-License-Identifier: GPL-3.0-or-later
+Copyright 2020 cb-stimmer)

@@ -82,3 +82,6 @@ In the example below if someone tips 50 tokens the 2b is set to the special tip 
   ]
 }
 ```
+
+[comment]: # (SPDX-License-Identifier: GPL-3.0-or-later
+Copyright 2020 cb-stimmer)

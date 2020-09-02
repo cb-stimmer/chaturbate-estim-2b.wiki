@@ -13,3 +13,6 @@ The settings are in a file that can be edited when the software is running, The 
 * [Settings](Settings)
 * [Usage](Usage)
 * [Chaturbate App](Chaturbate_App)
+
+[comment]: # (SPDX-License-Identifier: GPL-3.0-or-later
+Copyright 2020 cb-stimmer)

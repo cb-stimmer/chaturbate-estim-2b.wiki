@@ -27,3 +27,6 @@ Run in folder of chaturbate e-stim controller:
 npm install
 pip install pyserial
 ```
+
+[comment]: # (SPDX-License-Identifier: GPL-3.0-or-later
+Copyright 2020 cb-stimmer)
