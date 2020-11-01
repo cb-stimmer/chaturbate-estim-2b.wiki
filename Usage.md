@@ -14,5 +14,10 @@ yarn start <USERNAME HERE>
 npm start <USERNAME HERE>
 ```
 
+If you are using OBS studio for streaming there are two text files that can be used to visualize the status.
+File tip_cue.txt contains the settings that are cued.
+File current_setting.txt contains the current setting of the 2B and the time remaining.
+These files are placed in the same folder as the script.
+
 [comment]: # (SPDX-License-Identifier: GPL-3.0-or-later
 Copyright 2020 cb-stimmer)
